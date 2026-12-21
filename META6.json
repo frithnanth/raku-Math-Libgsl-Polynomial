@@ -17,7 +17,7 @@
   "depends": [
     "Distribution::Builder::MakeFromJSON",
     "Math::Libgsl::Complex",
-    "Math::Libgsl::Constants"
+    "Math::Libgsl::Constants:ver<0.0.14+>"
   ],
   "description": "An interface to libgsl, the Gnu Scientific Library - Polynomials.",
   "license": "Artistic-2.0",
