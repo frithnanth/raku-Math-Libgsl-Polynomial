@@ -1,6 +1,7 @@
 Revision history for Math-Libgsl-Polynomial
 
 {{$NEXT}}
+    - Add support for MacOS
 
 0.0.4  2024-02-05T11:27:48Z
     - Drop the obsolete .absolute call :-)
