@@ -4,19 +4,12 @@ unit module Math::Libgsl::Raw::Polynomial:ver<0.0.4>:auth<zef:FRITH>;
 
 use NativeCall;
 use Math::Libgsl::Raw::Complex;
+use Math::Libgsl::Constants;
 
 constant GSLHELPER = %?RESOURCES<libraries/gslhelper>;
 
 sub LIB {
-  run('/sbin/ldconfig', '-p', :chomp, :out)
-    .out
-    .slurp(:close)
-    .split("\n")
-    .grep(/^ \s+ libgsl\.so\. \d+ /)
-    .sort
-    .head
-    .comb(/\S+/)
-    .head;
+  $DYLIB-LOC
 }
 
 # Polynomial evaluation
